@@ -1,6 +1,6 @@
 These are the steps with the commands:
 First, you'll need to create a 'users' database with an existing higher privileged user and dump the **login-php-app.sql** file in it. 
-Then, you'll have to create a user called 'admin' with its password 'teste1'. \
+Then, you'll have to create a user called 'admin' with its password 'teste1'.
 1. Creating the 'users' database \
 `create database 'users';`
 2. Dumping info into 'users' database (from outside *mysql* console, and '#' means "as root") \
